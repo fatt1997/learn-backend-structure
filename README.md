@@ -11,7 +11,7 @@
 | 2 | Config | `.env`, `config/index.js` | ✅ เรียนแล้ว |
 | 3 | Database | `shared/database/index.js` | ✅ เรียนแล้ว |
 | 4 | Middleware | `shared/middlewares/` | ✅ เรียนแล้ว |
-| 5 | Routing | `modules/items/items.routes.js` | ⬜ |
+| 5 | Routing | `modules/items/items.routes.js` | ✅ เรียนแล้ว |
 | 6 | Controller | `modules/items/items.controller.js` | ⬜ |
 | 7 | Service | `modules/items/items.service.js` | ⬜ |
 | 8 | Repository | `modules/items/items.repository.js` | ⬜ |
