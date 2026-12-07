@@ -14,7 +14,7 @@
 | 5 | Routing | `modules/items/items.routes.js` | ✅ เรียนแล้ว |
 | 6 | Controller | `modules/items/items.controller.js` | ✅ เรียนแล้ว |
 | 7 | Service | `modules/items/items.service.js` | ✅ เรียนแล้ว |
-| 8 | Repository | `modules/items/items.repository.js` | ⬜ |
+| 8 | Repository | `modules/items/items.repository.js` | ✅ เรียนแล้ว |
 
 ## แก่น 8 ข้อ: ดึง → ทำ → ส่งต่อ
 
